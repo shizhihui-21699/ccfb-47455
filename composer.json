@@ -1,0 +1,21 @@
+{
+    "name": "chengjiao/nongjing-equity",
+    "description": "城郊街道农经站 集体经济组织股权分配服务（成员资格认定、折股量化、固化、继承、转让、分户）",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nongjing\\": "src/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.3.0"
+        }
+    }
+}
